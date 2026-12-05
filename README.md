@@ -1,4 +1,4 @@
-# AI-Assisted Question Error Triage for JEE/NEET
+# QValidator: JEE/NEET Question Error Verifier - Faculty Assistant
 
 A system that reviews student error reports on JEE/NEET questions, proposes small corrections, and presents them to faculty for approval.
 
