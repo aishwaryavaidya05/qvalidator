@@ -4,7 +4,7 @@ A system that reviews student error reports on JEE/NEET questions, proposes smal
 
 This project was built as an assignment for the Acadza AI internship round.
 
-**Live application:** [acadza-assign.vercel.app](https://acadza-assign.vercel.app/)
+**Live application:** [qvalidator.vercel.app](https://qvalidator.vercel.app/)
 
 > **Note:** This is a prototype built in one day. The user interface is therefore kept simple, with the focus on the triage logic, the safety checks and the core review workflow.
 
@@ -282,6 +282,7 @@ If live triage is unavailable, the console displays a message and shows the prec
 
 ## Future Scope
 
+- **Improve the user interface.** This was a one-day prototype, so the console is kept simple. Planned improvements include a cleaner layout, better mobile support, clearer visual hierarchy in the review queue, and a more polished before/after view.
 - Store decisions and audit logs in a shared database.
 - Add faculty login and user roles.
 - Use a second model to verify answer-key changes.
