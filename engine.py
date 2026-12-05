@@ -399,6 +399,12 @@ def main():
                 found.append({"questionId": q["_id"], "defect": "answer_key", "signals": [f"two blind solves say {s[0]}, key {k}"], "route": "faculty_review"})
         jdump(store, sp)
     jdump(results, BASE / "results.json", indent=1)
+    # tag each finding: does any student report already point at this question?
+    reported_ids = {}
+    for rp in all_reports: reported_ids.setdefault(rp["questionId"], []).append(rp["reportId"])
+    for f in found:
+        f["reportIds"] = reported_ids.get(f["questionId"], [])
+        f["reported"] = bool(f["reportIds"])
     jdump(found, BASE / "unreported.json", indent=1)
     pub = BASE / "public" / "data"; pub.mkdir(parents=True, exist_ok=True)
     for name, obj in [("results", results), ("unreported", found), ("extended", extended), ("reports", all_reports), ("questions", Qlist), ("taxonomy", tax)]:

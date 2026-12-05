@@ -5,7 +5,11 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R036"
+  ],
+  "reported": true
  },
  {
   "questionId": "63c7cce12981ed154ee92c94",
@@ -13,7 +17,11 @@
   "signals": [
    "two options have the same text"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R042"
+  ],
+  "reported": true
  },
  {
   "questionId": "68e872546e45ba37dcc16bc0",
@@ -21,7 +29,11 @@
   "signals": [
    "option C blank"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R011"
+  ],
+  "reported": true
  },
  {
   "questionId": "66fe9dbe22132e5a70a3e579",
@@ -29,7 +41,11 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R035"
+  ],
+  "reported": true
  },
  {
   "questionId": "68dea657387eea3d0d95f54a",
@@ -37,7 +53,9 @@
   "signals": [
    "qid SecAQ14 duplicated 3x"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [],
+  "reported": false
  },
  {
   "questionId": "68e8734442c06737d6e56da4",
@@ -45,7 +63,11 @@
   "signals": [
    "qid SecAQ14 duplicated 3x"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R029"
+  ],
+  "reported": true
  },
  {
   "questionId": "6956d79788d7701e5617bc29",
@@ -53,7 +75,11 @@
   "signals": [
    "two options have the same text"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R015"
+  ],
+  "reported": true
  },
  {
   "questionId": "6956d79788d7701e5617bc29",
@@ -61,7 +87,11 @@
   "signals": [
    "stray & in solution math"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R015"
+  ],
+  "reported": true
  },
  {
   "questionId": "622df25ab70e4b50e44ff837",
@@ -69,7 +99,11 @@
   "signals": [
    "figure referenced but no image"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R025"
+  ],
+  "reported": true
  },
  {
   "questionId": "612151a6a34397610a9a2e58",
@@ -77,7 +111,12 @@
   "signals": [
    "two options have the same text"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R018",
+   "R019"
+  ],
+  "reported": true
  },
  {
   "questionId": "60f742f6660d187cc13a8078",
@@ -85,7 +124,12 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R008",
+   "R007"
+  ],
+  "reported": true
  },
  {
   "questionId": "68f21df0941cda588bc0470b",
@@ -93,7 +137,11 @@
   "signals": [
    "qid SecAQ14 duplicated 3x"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R038"
+  ],
+  "reported": true
  },
  {
   "questionId": "617fa18efd53ff1629ed890f",
@@ -101,7 +149,11 @@
   "signals": [
    "exam tag in question"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R013"
+  ],
+  "reported": true
  },
  {
   "questionId": "6062ec84518e9535e120c422",
@@ -109,7 +161,11 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R027"
+  ],
+  "reported": true
  },
  {
   "questionId": "68f21caf941cda588bc04365",
@@ -117,7 +173,11 @@
   "signals": [
    "malformed mcq key ['', 'B']"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R021"
+  ],
+  "reported": true
  },
  {
   "questionId": "60f744b3f1b9bc7cc7b4a949",
@@ -125,7 +185,13 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R002",
+   "R003",
+   "R001"
+  ],
+  "reported": true
  },
  {
   "questionId": "68c801bc1b1dbc16dc93bf2b",
@@ -133,7 +199,11 @@
   "signals": [
    "stray & in solution math"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R039"
+  ],
+  "reported": true
  },
  {
   "questionId": "622f08d7b70e4b50e4500a1b",
@@ -141,7 +211,12 @@
   "signals": [
    "options found: ['A', 'B', 'C']"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R010",
+   "R009"
+  ],
+  "reported": true
  },
  {
   "questionId": "622f08d7b70e4b50e4500a1b",
@@ -149,7 +224,12 @@
   "signals": [
    "stray & in solution math"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R010",
+   "R009"
+  ],
+  "reported": true
  },
  {
   "questionId": "63765a28f1d8416ae0408d89",
@@ -157,7 +237,11 @@
   "signals": [
    "raw LaTeX in text"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R014"
+  ],
+  "reported": true
  },
  {
   "questionId": "68c8153cfb6b2f16e2d3ceaf",
@@ -165,7 +249,11 @@
   "signals": [
    "malformed mcq key ['A, B, D']"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R020"
+  ],
+  "reported": true
  },
  {
   "questionId": "68ecbacb2ec87a18deba1ad7",
@@ -173,6 +261,10 @@
   "signals": [
    "qid is null"
   ],
-  "route": "faculty_review"
+  "route": "faculty_review",
+  "reportIds": [
+   "R023"
+  ],
+  "reported": true
  }
 ]

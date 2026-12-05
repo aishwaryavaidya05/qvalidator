@@ -229,11 +229,14 @@ function renderMain(){
 /* ---------- unreported ---------- */
 function renderUnreported(host){
   const list=S.U.map((u,i)=>({...u,i,key:`U:${i}`}));
-  host.innerHTML=`<div class="card"><h2>Defects nobody reported (${list.length})</h2><div class="hint">Found by deterministic checks and blind re-solves. Always routed to faculty.</div></div>`+
-  list.map(u=>{const q=S.Q[u.questionId],d=S.dec[u.key];
-   return`<div class="card" style="${d?'opacity:.55':''}"><div class="head"><span class="chip defect">${esc(u.defect)}</span><b>${esc(qLabel(q))}</b><span class="hint">${esc(q?.qid||u.questionId)}</span></div>
+  const fresh=list.filter(u=>!u.reported),seen=list.filter(u=>u.reported);
+  const card=u=>{const q=S.Q[u.questionId],d=S.dec[u.key];
+   return`<div class="card" style="${d?'opacity:.55':''}"><div class="head"><span class="chip defect">${esc(u.defect)}</span><b>${esc(qLabel(q))}</b><span class="hint">${esc(q?.qid||u.questionId)}</span>${u.reported?`<span class="chip">students reported this question: ${esc(u.reportIds.join(', '))}</span>`:'<span class="chip good">no student report</span>'}</div>
    <p>${(u.signals||[]).map(esc).join('<br>')}</p><details><summary class="hint">Show question</summary><div class="content">${clean(body(q||{question:''}).question)}</div></details>
-   <p style="margin-bottom:0">${d?`<span class="hint">${esc(d.action)} at ${new Date(d.t).toLocaleTimeString()}</span>`:`<button class="btn" data-act="uack" data-i="${u.i}">Acknowledge</button> <button class="btn bad" data-act="udismiss" data-i="${u.i}">Dismiss</button>`}</p></div>`}).join('');
+   <p style="margin-bottom:0">${d?`<span class="hint">${esc(d.action)} at ${new Date(d.t).toLocaleTimeString()}</span>`:`<button class="btn" data-act="uack" data-i="${u.i}">Acknowledge</button> <button class="btn bad" data-act="udismiss" data-i="${u.i}">Dismiss</button>`}</p></div>`};
+  host.innerHTML=`<div class="card"><h2>Found by audit (${list.length})</h2><div class="hint">Found by deterministic checks and blind re-solves. Always routed to faculty. Questions with no student report come first.</div></div>
+  <div class="card"><h2>Defects nobody reported (${fresh.length})</h2></div>${fresh.map(card).join('')||'<div class="empty">None.</div>'}
+  <div class="card"><h2>Other problems on questions students already reported (${seen.length})</h2><div class="hint">These may differ from what the student reported, so they are worth a look.</div></div>${seen.map(card).join('')}`;
 }
 
 /* ---------- decisions ---------- */
@@ -261,7 +264,7 @@ function renderAll(){
   renderQueue();renderMain();
   const all=items(),d=all.filter(decided).length,sb=safeBatch().length;
   $('#progBar').style.width=(all.length?100*d/all.length:0)+'%';
-  $('#unrBtn').textContent=`Found by audit (${S.U.length})`;
+  $('#unrBtn').textContent=`Found by audit (${S.U.filter(u=>!u.reported).length} unreported)`;
   $('#bulkBtn').textContent=`Approve safe fixes (${sb})`;$('#bulkBtn').disabled=!sb}
 
 /* ---------- live triage ---------- */
